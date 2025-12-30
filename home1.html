@@ -65,345 +65,676 @@
 
 
 
+<section class="hero-packaging">
+  <div class="hero-container">
 
-<!-- 🧭 Hero Section -->
-<section class="agency-hero">
-  <!-- Two images for smooth crossfade -->
-  <img id="hero-bg-1" src="assets/iamges/home1.1.webp" class="hero-bg active" alt="Hero Image 1">
-  <img id="hero-bg-2" src="assets/iamges/home1.2.webp" class="hero-bg" alt="Hero Image 2">
+    <!-- LEFT CONTENT -->
+    <div class="hero-left">
 
-  <div class="hero-content">
-    <h1>Premium Paper & Packaging for Brands That Demand Excellence <span> That Demand Excellence</span></h1>
-    <p>  From luxury rigid boxes to high-strength corrugated packaging, we craft products that combine beauty, strength, and sustainability. Our solutions ensure your brand leaves a powerful impression from the moment customers see the box.</p>
-    <button class="cta-btn" onclick="window.location.href='404page.html'">
-      JOIN NOW <i class="fa-solid fa-arrow-right"></i>
-    </button>
-  </div>
-</section>
+     <h1 class="animate-text heading">
+  Make The Best Packaging
+</h1>
 
-
-<!-- 🧭 About Us Section -->
-<section class="about-us">
-  <div class="about-container">
-    <div class="about-left slide-right">
-      <img src="assets/iamges/home1.15.webp" alt="About Stackly Agency">
-    </div>
-
-    <div class="about-right slide-left">
-      <h4>About Us</h4>
-      <h2>Where Strength Meets Sustainability</h2>
-      <p>
-      Stackly began with a simple belief: every product deserves packaging that protects, performs, and elevates the brand. We’re a modern paper and packaging company blending craftsmanship, material science, and smart design to create packaging that truly makes an impact.
-      <p>
-    Our team works like a well-coordinated production line. Designers craft visuals and structure, material experts choose the right papers and boards, and engineers ensure strength, durability, and efficiency. The result is packaging that looks premium, feels sturdy, and supports your brand’s goals seamlessly.
-      </p>
-
-      <ul class="about-points">
-        <li><i class="fa-solid fa-check"></i> We create packaging that looks premium, performs reliably, and delivers a memorable experience from the moment it’s picked up.”  </li>
-        
-      </ul>
-
-      <a href="404page.html" class="about-btn">
-        Learn More <i class="fa-solid fa-arrow-right"></i>
-      </a>
-    </div>
-  </div>
-</section>
-
-
-<!--ACCOUNTS-->
-<section id="accounts" class="account-section">
-  <div class="container">
-    <div class="heading-box">
-      <h5 class="sub-heading">Paper & Products</h5>
-      <h2 class="main-heading"> Tougher Boxes. Brighter Ideas.</h2>
-    </div>
-
-    <div class="card-wrapper">
-      <div class="finance-card">
-        <div class="icon">📦</div>   <!-- Creativity / Design -->
-
-       <h3>Custom Packaging Solutions</h3>
-<p>
- Work built around your product. We craft tailored packaging designs, materials, and structures that align with your brand’s identity and goals. Every box, label, and material choice is shaped to match your vision, protect your product, and support your growth.
+<p class="animate-text paragraph">
+  Premium sustainable packaging solutions designed for modern brands.
 </p>
-</div>
+<a href="404page.html" class="primary-btn move-btn">Learn More</a>
 
-      <div class="finance-card">
-        <div class="icon">💡</div>   
-       <h3>Tailored Packaging Solutions</h3>
-<p>
-Every box, board, and detail is made to fit your product perfectly. From structure to finishing, we craft packaging that supports your story and strengthens your brand presence..
-</p>
+
+      <!-- IMAGE FLOW -->
+      <div class="image-flow">
+
+        <!-- TWO IMAGES -->
+        <div class="img-group">
+          <img src="assets/iamges/blog2.3.webp" alt="">
+          <img src="assets/iamges/blog2.4.webp" alt="">
+        </div>
+
+        <!-- ARROW -->
+        <div class="flow-arrow">
+          ➜
+        </div>
+
+        <!-- THREE IMAGES -->
+        <div class="img-group">
+          <img src="assets/iamges/blog2.1.webp" alt="">
+          <img src="assets/iamges/blog2.2.webp" alt="">
+          <img src="assets/iamges/blog2.6.webp" alt="">
+        </div>
+
       </div>
 
-      <div class="finance-card">
-        <div class="icon">🚀</div>  
-        <h3>Smart Packaging Strategy</h3>
-<p>
- From concept to shelf, we create packaging plans built around your needs — combining material science, design clarity, and production efficiency for real results.
-</p>
+    </div>
+
+    <!-- RIGHT IMAGE -->
+    <div class="hero-right">
+      <img src="assets/iamges/bottle.webp" alt="">
+    </div>
+
+  </div>
+</section>
+
+<script>
+  document.querySelectorAll('.animate-text').forEach(el => {
+    const text = el.textContent.trim();
+    const words = text.split(' ');
+    el.textContent = '';
+
+    words.forEach((word, index) => {
+      const span = document.createElement('span');
+      span.textContent = word;
+      span.style.opacity = '0';
+      span.style.display = 'inline-block';
+      span.style.transform = 'translateY(10px)';
+      span.style.transition = 'opacity 0.4s ease, transform 0.4s ease';
+
+      el.appendChild(span);
+
+      // ✅ ADD SPACE BETWEEN WORDS (THIS FIXES IT)
+      el.appendChild(document.createTextNode(' '));
+
+      setTimeout(() => {
+        span.style.opacity = '1';
+        span.style.transform = 'translateY(0)';
+      }, index * 120);
+    });
+  });
+</script>
+
+
+
+<section class="about-section">
+  <div class="about-container">
+
+    <!-- LEFT CARDS -->
+    <div class="about-cards">
+
+      <div class="info-card reveal delay-1">
+        <div class="icon-wrap">
+          <!-- Eye SVG -->
+          <svg viewBox="0 0 24 24">
+            <path d="M12 5c5 0 9 5 9 7s-4 7-9 7-9-5-9-7 4-7 9-7z" fill="none" stroke="white" stroke-width="1.5"/>
+            <circle cx="12" cy="12" r="3" fill="white"/>
+          </svg>
+        </div>
+        <h3>Our Vision</h3>
+        <p>
+          At Stackly Paper, our vision is to deliver sustainable,
+          innovative packaging that enhances brand identity
+          while protecting the environment.
+        </p>
+      </div>
+
+      <div class="info-card alt reveal delay-2">
+        <div class="icon-wrap">
+          <!-- Target SVG -->
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="9" fill="none" stroke="white" stroke-width="1.5"/>
+            <circle cx="12" cy="12" r="5" fill="none" stroke="white" stroke-width="1.5"/>
+            <circle cx="12" cy="12" r="2" fill="white"/>
+          </svg>
+        </div>
+        <h3>Our Mission</h3>
+        <p>
+          Our mission is to create premium paper packaging solutions
+          that combine durability, design excellence, and eco-friendly
+          manufacturing standards.
+        </p>
+      </div>
+
+    </div>
+
+    <!-- RIGHT CONTENT -->
+    <div class="about-content reveal delay-3">
+      <h2>Excellence In Printing<br>And Packaging</h2>
+      <p>
+        Stackly Paper is committed to delivering high-quality printing
+        and packaging solutions using modern technology, skilled craftsmanship,
+        and sustainable materials for global brands.
+      </p>
+
+      <div class="partners">
+        <span>Our Partners:</span>
+        <div class="partner-logos">
+          <span>STACKLY</span>
+          <span>PREYFOXTECHNOLOGY</span>
+          <span>PREYSTACK</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<script>
+  const animatedItems = document.querySelectorAll('.reveal');
+
+  function checkScrollAnimation() {
+    const windowHeight = window.innerHeight;
+
+    animatedItems.forEach(item => {
+      const elementTop = item.getBoundingClientRect().top;
+      const revealPoint = 120;
+
+      if (elementTop < windowHeight - revealPoint) {
+        item.classList.add('show');
+      }
+    });
+  }
+
+  window.addEventListener('scroll', checkScrollAnimation);
+  window.addEventListener('load', checkScrollAnimation);
+</script>
+
+
+
+
+
+<section class="why-section">
+
+  <div class="stats-row">
+
+  <!-- EXPERIENCE -->
+  <div class="stat-box">
+    <div class="stat-icon">
+      <!-- BOX / PACKAGE SVG -->
+      <svg viewBox="0 0 24 24">
+        <path d="M3 7l9-4 9 4-9 4-9-4z" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M3 7v10l9 4 9-4V7" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      </svg>
+    </div>
+    <span class="stat-num" data-target="23">0</span>
+    <p>Experience</p>
+  </div>
+
+  <!-- CUSTOMER RATE -->
+  <div class="stat-box">
+    <div class="stat-icon dark">
+      <!-- USER SVG -->
+      <svg viewBox="0 0 24 24">
+        <circle cx="12" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M4 20c0-4 16-4 16 0" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      </svg>
+    </div>
+    <span class="stat-num" data-target="5.8">0</span><span class="plus">+</span>
+    <p>Customer Rate</p>
+  </div>
+
+  <!-- PROJECT DONE -->
+  <div class="stat-box">
+    <div class="stat-icon">
+      <!-- CHECK SVG -->
+      <svg viewBox="0 0 24 24">
+        <path d="M5 13l4 4L19 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <span class="stat-num" data-target="6.1">0</span><span class="plus">+</span>
+    <p>Project Done</p>
+  </div>
+
+</div>
+
+
+  <!-- MAIN CONTENT -->
+  <div class="why-container">
+
+    <!-- LEFT -->
+    <div class="why-left reveal">
+      <h2>Why<br>Choose Us</h2>
+      <p>
+        Stackly delivers premium paper and packaging solutions
+        with modern design, sustainable materials, and trusted quality.
+      </p>
+
+      <a href="404page.html" class="primary-btn move-btn">Learn More</a>
+    </div>
+
+    <!-- CENTER IMAGE -->
+    <div class="why-image reveal">
+      <!-- YOU WILL ADD IMAGE -->
+      <img src="assets/iamges/soft.webp" alt="Packaging Image">
+    </div>
+
+    <!-- RIGHT -->
+    <div class="why-right">
+
+      <div class="feature-card reveal delay-1">
+        <span class="icon">👍</span>
+        <div>
+          <h4>Premium Quality</h4>
+          <p>High-grade materials with strict quality checks.</p>
+        </div>
+      </div>
+
+      <div class="feature-card reveal delay-2">
+        <span class="icon">🎧</span>
+        <div>
+          <h4>24/7 Support</h4>
+          <p>Always available to assist your business needs.</p>
+        </div>
+      </div>
+
+      <div class="feature-card light reveal delay-3">
+        <span class="icon">🌱</span>
+        <div>
+          <h4>Eco Friendly</h4>
+          <p>Sustainable packaging for a greener future.</p>
+        </div>
+      </div>
 
     </div>
   </div>
 </section>
 
-<!-- ========================
-     HERO VIDEO SECTION
-========================= -->
-<section class="hero-section" style="position: relative; height: 90vh;">
-  <!-- Background image -->
-  
-  <!-- Text content -->
-   <!-- Text content -->
-  <div class="hero-content">
-    <h5 class="hero-subtitle">WATCH VIDEO</h5>
-    <h1 class="hero-title">Exclusive Video Presentation</h1>
-    <p class="hero-text">
-     From concept to production, we build packaging solutions around your needs — blending material expertise, smart structural design, and efficient manufacturing for reliable results.
+
+<script>
+  const counters = document.querySelectorAll('.stat-num');
+  let counterStarted = false;
+
+  function startCounters() {
+    counters.forEach(counter => {
+      const target = parseFloat(counter.dataset.target);
+      let value = 0;
+
+      const speed = target > 10 ? 40 : 60;
+
+      const update = () => {
+        value += target / 60;
+        if (value < target) {
+          counter.textContent = value.toFixed(1).replace('.0','');
+          requestAnimationFrame(update);
+        } else {
+          counter.textContent = target;
+        }
+      };
+      update();
+    });
+
+    // loop again
+    setTimeout(() => {
+      counters.forEach(c => c.textContent = '0');
+      startCounters();
+    }, 4000);
+  }
+
+  function checkScroll() {
+    const trigger = window.innerHeight - 120;
+    document.querySelectorAll('.reveal').forEach(el => {
+      if (el.getBoundingClientRect().top < trigger) {
+        el.classList.add('show');
+      }
+    });
+
+    if (!counterStarted && document.querySelector('.stats-row').getBoundingClientRect().top < trigger) {
+      counterStarted = true;
+      startCounters();
+    }
+  }
+
+  window.addEventListener('scroll', checkScroll);
+  window.addEventListener('load', checkScroll);
+</script>
+
+
+
+<section class="services-section">
+  <div class="services-wrap reveal">
+
+    <h2>Excellence In Printing</h2>
+    <p class="services-sub">
+      High quality paper and packaging solutions crafted for modern brands.
     </p>
 
-    <div class="hero-buttons">
-      <!-- CTA Button -->
-      <a href="404page.html" class="cta-btn">Start a Demo</a>
+    <div class="services-grid">
 
-     
-</section>
+      <!-- CARD 1 -->
+      <div class="service-card light reveal delay-1">
+        <div class="icon-circle">
+          <!-- Gear SVG -->
+          <svg viewBox="0 0 24 24">
+  <path d="M12 8a4 4 0 100 8 4 4 0 000-8z" fill="none" stroke="currentColor" stroke-width="1.6"/>
+  <path d="M3 12h2m14 0h2M12 3v2m0 14v2" stroke="currentColor" stroke-width="1.6"/>
+  <path d="M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"
+        stroke="currentColor" stroke-width="1.6"/>
+</svg>
 
-<!-- ========================
-     VIDEO POPUP
-========================= -->
-<div class="video-popup" id="videoPopup">
-  <div class="video-wrapper">
-    <span class="close-btn" id="closePopup">&times;</span>
-    <iframe
-      id="videoFrame"
-      src="https://www.youtube.com/embed/cO73XRRnytQ?si=Xhe_NScaHPmFW4dt"
-      frameborder="0"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-      allowfullscreen>
-    </iframe>
-  </div>
-</div>
-<!-- ========================
-     SERVICES / FEATURES SECTION
-========================= -->
-<section class="features-section">
-  <div class="container">
-    <h5 class="section-subtitle">— Our Core Features —</h5>
-    <h2 class="section-title">Delivering Next-Generation Packaging
-</h2>
-
-    <div class="features-grid">
-      <!-- Row 1 -->
-      <div class="feature-card">
-        <img src="assets/iamges/recycleacrdboard.webp" alt="Tax Consulting">
-        <div class="card-content">
-          <h3> Premium Materials Design</h3>
-          <p>We source and use high-quality papers, boards, and corrugated materials that improve durability and print finish.
-Whether it's kraft, duplex, SBS, rigid board, or corrugated flutes, we ensure  material  strength.</p>
         </div>
+        <h4>Product Assembly</h4>
+        <p>End-to-end paper product assembly with precision.</p>
+        <a href="404page.html">Learn More</a>
       </div>
 
-      <div class="feature-card">
-        <img src="assets/iamges/custom .webp" alt="Business Accounting">
-        <div class="card-content">
-          <h3>Custom Packaging Design</h3>
-          <p>We create packaging that fits your product perfectly — not the other way around.
-Our structural designers craft dielines, shapes, and box styles that balance aesthetics, protection, and cost efficiency. </p>
+      <!-- CARD 2 -->
+      <div class="service-card green reveal delay-2">
+        <div class="icon-circle">
+          <!-- Box SVG -->
+         <svg viewBox="0 0 24 24">
+  <path d="M3 7l9-4 9 4-9 4-9-4z" fill="none" stroke="currentColor" stroke-width="1.6"/>
+  <path d="M3 7v10l9 4 9-4V7" fill="none" stroke="currentColor" stroke-width="1.6"/>
+  <path d="M12 11v9" stroke="currentColor" stroke-width="1.6"/>
+</svg>
+
         </div>
+        <h4>Custom Packaging</h4>
+        <p>Custom paper packaging designed to fit your brand.</p>
+        <a href="404page.html">Learn More</a>
       </div>
 
-      <div class="feature-card">
-        <img src="assets/iamges/protective.webp" alt="Payroll Management">
-        <div class="card-content">
-          <h3>Sustainable & Eco-Friendly Solutions</h3>
-          <p>We design eco-conscious packaging using recyclable, biodegradable, and responsibly sourced materials.
-With reduced plastic usage, water-based inks, and minimal-waste production, we help brands .</p>
+      <!-- CARD 3 -->
+      <div class="service-card dark reveal delay-3">
+        <div class="icon-circle">
+          <!-- Bulb SVG -->
+          <svg viewBox="0 0 24 24">
+  <path d="M12 2a7 7 0 00-4 12c1 1 1 2 1 3h6c0-1 0-2 1-3a7 7 0 00-4-12z"
+        fill="none" stroke="currentColor" stroke-width="1.6"/>
+  <path d="M9 18h6M10 22h4" stroke="currentColor" stroke-width="1.6"/>
+</svg>
+
         </div>
+        <h4>Branding Support</h4>
+        <p>Creative branding for premium paper products.</p>
+        <a href="404page.html">Learn More</a>
       </div>
 
-      <!-- Row 2 -->
-      <div class="feature-card">
-        <img src="assets/iamges/protect engineering.webp" alt="Financial Planning">
-        <div class="card-content">
-          <h3>Strong Protection Engineering</h3>
-          <p>Our packaging is built to protect.
-We engineer box structures that withstand compression, impact, and moisture during storage and transport. Inserts, partitions, and reinforced edges ensure delicate products .</p>
+      <!-- CARD 4 -->
+      <div class="service-card steel reveal delay-4">
+        <div class="icon-circle">
+          <!-- Headset SVG -->
+          <svg viewBox="0 0 24 24">
+  <path d="M4 12a8 8 0 0116 0" fill="none" stroke="currentColor" stroke-width="1.6"/>
+  <rect x="2" y="12" width="4" height="6" rx="2"
+        fill="none" stroke="currentColor" stroke-width="1.6"/>
+  <rect x="18" y="12" width="4" height="6" rx="2"
+        fill="none" stroke="currentColor" stroke-width="1.6"/>
+  <path d="M12 20h4" stroke="currentColor" stroke-width="1.6"/>
+</svg>
+
         </div>
+        <h4>Consulting Services</h4>
+        <p>Expert guidance for packaging excellence.</p>
+        <a href="404page.html">Learn More</a>
       </div>
 
-      <div class="feature-card">
-        <img src="assets/iamges/reliable.webp" alt="Auditing">
-        <div class="card-content">
-          <h3> Reliable Delivery & Fulfillment</h3>
-          <p>We manage the complete production-to-delivery pipeline with strict timelines.
-Your packaging is produced efficiently, packed safely, and dispatched on time — ensuring smooth supply-chain operations.</p>
-        </div>
-      </div>
-
-      <div class="feature-card">
-        <img src="assets/iamges/brand.webp" alt="Budgeting">
-        <div class="card-content">
-          <h3>Brand-Focused Printing & Finishing</h3>
-          <p>Your packaging becomes a branding asset with our premium printing and finishing.
-We offer offset, digital, and flexo printing along with laminations, UV coatings, embossing, foiling, and textured finishes</p>
-        </div>
-      </div>
     </div>
   </div>
 </section>
 
 
 
+<section class="pricing-section">
+  <div class="pricing-wrap">
 
-<!-- Why Choose Us Section -->
-<section class="why-choose-us" id="why-choose-us">
-  <div class="why-choose-us-container">
-    <!-- Left: Image -->
-    <div class="why-choose-us-image">
-      <img src="assets/iamges/whychoose.webp" alt="Why Choose Us">
-    </div>
-
-    <!-- Right: Content -->
-    <div class="why-choose-us-content ">
-     <h2>Why Choose Stackly</h2>
-  <p>We blend material expertise with engineering precision to deliver packaging that looks premium—and performs even better.</p>
-  <ul>
-    <li>✔ <strong>Expert-Led Teams</strong> — Direct access to structural designers, material specialists, and production engineers who build and deliver high-quality packaging.<li>
-    <li>✔ <strong>Speed with Consistency</strong> — Fast prototyping, clear timelines, and efficient production runs backed by strict quality checks at every stage.</li>
-    <li>✔ <strong>Performance-Driven Results</strong> — Packaging tested for strength, durability, and product protection with measurable metrics like ECT, BCT, and moisture resistance.</li>
-    <li>✔ <strong>Full Ownership & Transparency</strong> — Clients receive final dielines, samples, artwork files, and production rights with no restrictions or hidden lock-ins.</li>
-    <li>✔ <strong>Flexible Production Capacity</strong> — From small custom batches to large-scale manufacturing, we scale output based on your demand and supply-chain requirements.</li>
-  </ul>
-    </div>
-  </div>
-</section>
-
-
-
-
-<section class="testimonial-section">
-  <div class="testimonial-container">
-    <!-- Left Side -->
-    <div class="testimonial-left">
-      <div class="quote-icon">“</div>
-      <div class="client-images">
-        <img src="assets/iamges/testimonails.webp" alt="Main Client" class="client-main">
-        <img src="assets/iamges/testimonails3.webp" alt="Client Small" class="client-small">
-      </div>
-    </div>
-
-    <!-- Right Side -->
-    <div class="testimonial-right">
-      <h5 class="testimonial-subtitle">Medium — product + operations focus</h5>
-      <h2 class="testimonial-title">
-     Real Impact & Meaningful Outcomes
-      </h2>
-      <p class="testimonial-text">
-       “Stackly didn’t just design our boxes — they redesigned how we manufacture them. Their smart material choices (lower-cost kraft blends), efficient dieline engineering, and clear artwork handoffs sped up production, reduced material waste, and improved shelf impact. We launched faster and our fulfillment team had fewer returns. A true partner for scaling packaging operations.”
+    <!-- LEFT CONTENT -->
+    <div class="pricing-left reveal">
+      <h2>Our Pricing</h2>
+      <p>
+        Stackly offers flexible and transparent pricing plans designed to
+        support startups, growing businesses, and enterprises with reliable
+        paper and packaging solutions.
       </p>
-      <div class="testimonial-author">
-        <img src="assets/iamges/testiminal6.webp" alt="David Carter">
-        <div>
-          <h4>David Carter</h4>
-          <span>Chief Financial Officer, stackly</span>
+      <a href="404page.html" class="primary-btn">Learn More</a>
+    </div>
+
+    <!-- RIGHT CARDS -->
+    <div class="pricing-cards">
+
+      <!-- BASIC PLAN -->
+      <div class="price-card reveal delay-1">
+
+        <!-- IMAGE SPACE (YOU WILL ADD IMAGE) -->
+        <div class="price-image">
+          <img src="assets/iamges/pr1.webp" alt="">
         </div>
+
+        <div class="price-head green">
+          <h4>Basic Plan</h4>
+          <h3>$56 <span>/Month</span></h3>
+          <p>
+            Ideal for small businesses looking for reliable and affordable
+            packaging solutions.
+          </p>
+        </div>
+
+        <ul class="price-features">
+          <li>Standard paper packaging</li>
+          <li>Basic branding support</li>
+          <li>Email & business-hour support</li>
+        </ul>
+
+        <button class="price-btn green-btn">Get Package</button>
       </div>
+
+      <!-- PREMIUM PLAN -->
+      <div class="price-card reveal delay-2">
+
+        <!-- IMAGE SPACE (YOU WILL ADD IMAGE) -->
+        <div class="price-image">
+          <img src="assets/iamges/pr2.webp" alt=""> 
+        </div>
+
+        <div class="price-head dark">
+          <h4>Premium Plan</h4>
+          <h3>$87 <span>/Month</span></h3>
+          <p>
+            Designed for brands that require premium materials,
+            advanced customization, and priority support.
+          </p>
+        </div>
+
+        <ul class="price-features">
+          <li>Premium packaging materials</li>
+          <li>Advanced branding & customization</li>
+          <li>24/7 priority customer support</li>
+        </ul>
+
+        <button class="price-btn dark-btn">Get Package</button>
+      </div>
+
     </div>
   </div>
 </section>
 
 
-<section class="team-section" id="team">
-  <div class="team-container">
-    <h2 class="team-title">Meet Our Team</h2>
+<script>
+  const pricingItems = document.querySelectorAll('.reveal');
 
-    <div class="team-grid">
-      <!-- Member 1 -->
-      <div class="team-card reveal-left">
-        <div class="team-image">
-          <img src="assets/iamges/man1.webp" alt="John N. Holmes">
-          <div class="image-overlay"></div> 
-         
-        </div>
-        <div class="team-info">
-          <h3>John N. Holmes</h3>
-        </div>
-      </div>
+  function animatePricing() {
+    const triggerPoint = window.innerHeight - 120;
 
-      <!-- Member 2 -->
-      <div class="team-card reveal-left">
-        <div class="team-image">
-          <img src="assets/iamges/man2.webp" alt="Kenneth A. Spencer">
-          <div class="image-overlay"></div> 
-          
-        </div>
-        <div class="team-info">
-          <h3>Kenneth A. Spencer</h3>
-          
-        </div>
-      </div>
+    pricingItems.forEach(item => {
+      if (item.getBoundingClientRect().top < triggerPoint) {
+        item.classList.add('show');
+      }
+    });
+  }
 
-      <!-- Member 3 -->
-      <div class="team-card reveal-right">
-        <div class="team-image">
-          <img src="assets/iamges/man5.webp" alt="David K. Marble">
-          <div class="image-overlay"></div> 
-          
-        </div>
-        <div class="team-info">
-          <h3>David K. Marble</h3>
-        
-        </div>
-      </div>
+  window.addEventListener('scroll', animatePricing);
+  window.addEventListener('load', animatePricing);
+</script>
 
-      <!-- Member 4 -->
-      <div class="team-card reveal-right">
-        <div class="team-image">
-          <img src="assets/iamges/man4.webp" alt="Raymond Grimes">
-          <div class="image-overlay"></div> 
-         
-        </div>
-        <div class="team-info">
-          <h3>Raymond Grimes</h3>
-          
-        </div>
-      </div>
+
+<section class="custom-design">
+  <div class="custom-wrap">
+
+    <!-- LEFT IMAGE -->
+    <div class="custom-left reveal">
+      <!-- YOU WILL ADD IMAGE -->
+      <img src="assets/iamges/plastic.webp" alt="Product Image" class="left-product">
     </div>
+
+    <!-- RIGHT CONTENT -->
+    <div class="custom-right reveal delay-1">
+      <h2>Custom Design<br>And Print Service</h2>
+
+      <div class="pill-list">
+
+        <!-- BURGER BOX -->
+        <div class="pill pill-green">
+          <div class="pill-text">
+  <h4>Burger Box</h4>
+  <a href="404page.html" class="text-link">
+    Learn More
+    <span class="arrow">→</span>
+  </a>
+</div>
+
+          <div class="pill-image">
+            <!-- YOU WILL ADD IMAGE -->
+            <img src="assets/iamges/burger.webp" alt="Burger Box">
+          </div>
+        </div>
+
+        <!-- PIZZA BOX -->
+        <div class="pill pill-dark">
+          <div class="pill-text">
+  <h4>Pizza Box</h4>
+  <a href="404page.html" class="text-link">
+    Learn More
+    <span class="arrow">→</span>
+  </a>
+</div>
+
+          <div class="pill-image">
+            <!-- YOU WILL ADD IMAGE -->
+            <img src="assets/iamges/pizza.webp" alt="Pizza Box">
+          </div>
+        </div>
+
+      </div>
+
+      <div class="cta-buttons inline-actions">
+  <a href="404page.html" class="btn primary-btn">View More</a>
+
+  <a href="404page.html" class="text-link dark-link">
+    Learn More
+    <span class="arrow">→</span>
+  </a>
+</div>
+
+    </div>
+
+  </div>
+</section>
+
+<script>
+  const items = document.querySelectorAll('.reveal');
+
+  function revealOnScroll() {
+    const trigger = window.innerHeight - 120;
+    items.forEach(el => {
+      if (el.getBoundingClientRect().top < trigger) {
+        el.classList.add('show');
+      }
+    });
+  }
+
+  window.addEventListener('scroll', revealOnScroll);
+  window.addEventListener('load', revealOnScroll);
+</script>
+
+
+<section class="how-work-section">
+  <div class="how-work-wrap">
+
+    <!-- LEFT CONTENT -->
+    <div class="how-work-left reveal">
+      <h2>How We Work</h2>
+      <p>
+        Stackly follows a streamlined packaging process to ensure
+        quality, efficiency, and timely delivery for every order.
+      </p>
+
+      <a href="404page.html" class="btn primary-btn">View More</a>
+    </div>
+
+    <!-- STEPS -->
+    <div class="how-work-steps">
+
+      <!-- STEP 1 -->
+      <div class="work-step reveal delay-1">
+        <div class="step-icon light">
+          <!-- LIST SVG -->
+          <svg viewBox="0 0 24 24">
+            <path d="M4 6h16M4 12h16M4 18h16" 
+              fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round"/>
+            <circle cx="2" cy="6" r="1.5" fill="currentColor"/>
+            <circle cx="2" cy="12" r="1.5" fill="currentColor"/>
+            <circle cx="2" cy="18" r="1.5" fill="currentColor"/>
+          </svg>
+        </div>
+        <h4>Choose Your Packaging</h4>
+        <p>
+          Select the right paper packaging solution that fits your
+          product and brand needs.
+        </p>
+      </div>
+
+      <!-- ARROW -->
+      <div class="step-arrow">→</div>
+
+      <!-- STEP 2 -->
+      <div class="work-step reveal delay-2">
+        <div class="step-icon dark">
+          <!-- PROCESS SVG -->
+          <svg viewBox="0 0 24 24">
+            <path d="M12 4a8 8 0 108 8" 
+              fill="none" stroke="currentColor" stroke-width="2"/>
+            <path d="M12 8v4l3 3" 
+              fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h4>Packaging In Process</h4>
+        <p>
+          Our experts design, print, and assemble your packaging
+          with precision and care.
+        </p>
+      </div>
+
+      <!-- ARROW -->
+      <div class="step-arrow">→</div>
+
+      <!-- STEP 3 -->
+      <div class="work-step reveal delay-3">
+        <div class="step-icon light">
+          <!-- BOX SVG -->
+          <svg viewBox="0 0 24 24">
+            <path d="M3 7l9-4 9 4-9 4-9-4z"
+              fill="none" stroke="currentColor" stroke-width="2"/>
+            <path d="M3 7v10l9 4 9-4V7"
+              fill="none" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </div>
+        <h4>Packaging Ready To Use</h4>
+        <p>
+          Finished products are quality-checked and ready for
+          safe delivery to your business.
+        </p>
+      </div>
+
+    </div>
+
   </div>
 </section>
 
 
+<script>
+  const workItems = document.querySelectorAll('.reveal');
 
+  function showOnScroll() {
+    const trigger = window.innerHeight - 120;
+    workItems.forEach(item => {
+      if (item.getBoundingClientRect().top < trigger) {
+        item.classList.add('show');
+      }
+    });
+  }
 
-<!-- CTA BANNER SECTION -->
-<section class="cta-banner">
-  <div class="cta-banner-content">
-    <p class="cta-subtext">Get a Quote</p>
-    <h1 class="cta-title"> Packaging that communicates clearly. Production that performs reliably..</h1>
-    <a href="404page.html" class="cta-button">Get Started Now</a>
-  </div>
-</section>
-
-<!-- BRAND LOGO MARQUEE SECTION -->
-<section class="brand-slider">
-  <div class="brand-track">
-    <img src="assets/iamges/marque1.webp" alt="Company 1">
-    <img src="assets/iamges/marque2.webp" alt="Company 2">
-    <img src="assets/iamges/marque3.webp" alt="Company 3">
-    <img src="assets/iamges/marque4.webp" alt="Company 4">
-    <img src="assets/iamges/marque5.webp" alt="Company 5">
-    <img src="assets/iamges/marque6.webp" alt="Company 6">
-    <!-- Duplicate for smooth infinite loop -->
-    <img src="assets/iamges/marque7.webp" alt="Company 1">
-    <img src="assets/iamges/marque8.webp" alt="Company 2">
-    <img src="assets/iamges/marque9.webp" alt="Company 3">
-    <img src="assets/iamges/marque10.webp" alt="Company 4">
-    <img src="assets/iamges/marque4.webp" alt="Company 5">
-    <img src="assets/iamges/marque7.webp" alt="Company 6">
-  </div>
-</section>
+  window.addEventListener('scroll', showOnScroll);
+  window.addEventListener('load', showOnScroll);
+</script>
 
 
 
@@ -489,84 +820,7 @@ With deep industry expertise and precision engineering, we help your products st
 
 <!-- ✅ JavaScript for Background Slideshow -->
 <script>
-  const images = [
-    'assets/iamges/home1.1.webp',
-    'assets/iamges/home1.2.webp',
-    'assets/iamges/home1.3.webp'
-  ];
-
-  let index = 0;
-  const img1 = document.getElementById('hero-bg-1');
-  const img2 = document.getElementById('hero-bg-2');
-  let showingFirst = true;
-
-  setInterval(() => {
-    index = (index + 1) % images.length;
-
-    if (showingFirst) {
-      img2.src = images[index];
-      img2.classList.add('active');
-      img1.classList.remove('active');
-    } else {
-      img1.src = images[index];
-      img1.classList.add('active');
-      img2.classList.remove('active');
-    }
-
-    showingFirst = !showingFirst;
-  }, 4000); // change every 4 seconds (you can adjust)
-
-
-
-
-
-  // Select all elements with slide animation
-  const slideElements = document.querySelectorAll('.slide-left, .slide-right');
-
-  const scrollTrigger = () => {
-    slideElements.forEach((el) => {
-      const elementTop = el.getBoundingClientRect().top;
-      const triggerPoint = window.innerHeight - 100;
-
-      if (elementTop < triggerPoint) {
-        el.classList.add('show');
-      }
-    });
-  };
-
-  window.addEventListener('scroll', scrollTrigger);
-  // Run once in case section is already visible
-  scrollTrigger();
-
-
-
-
-// Simple inline function as backup
-document.addEventListener('DOMContentLoaded', () => {
-  const playBtn = document.getElementById('playVideoBtn');
-  const videoPopup = document.getElementById('videoPopup');
-  const closePopup = document.getElementById('closePopup');
-  const videoFrame = document.getElementById('videoFrame');
-
-  const videoURL = "https://www.youtube.com/embed/digpucxFbMo?autoplay=1&si=i5XZONAZM2mBjTM-";
-
-  playBtn.addEventListener('click', () => {
-    videoFrame.src = videoURL;
-    videoPopup.classList.add('active');
-  });
-
-  closePopup.addEventListener('click', () => {
-    videoPopup.classList.remove('active');
-    videoFrame.src = "";
-  });
-
-  videoPopup.addEventListener('click', (e) => {
-    if (e.target === videoPopup) {
-      videoPopup.classList.remove('active');
-      videoFrame.src = "";
-    }
-  });
-});
+ 
 
 // ✅ Grab ALL reveal elements — from any section
 const revealElements = document.querySelectorAll(

@@ -7,7 +7,7 @@
    <link rel="icon" href="assets/iamges/logo1.webp" type="image/png">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body >
 
   <!-- HEADER -->
   <header class="site-header" role="banner">
@@ -144,34 +144,419 @@
 
 
 
-  <main>
-  <section class="hero-vid" id="heroVid">
-    <!-- Single video source (replace path if needed) -->
-    <video id="bgVideo" class="bg-video" autoplay muted loop playsinline poster="" aria-hidden="true">
-      <source src="assets/videos/paper1.mp4" type="video/mp4">
-  
-    </video>
-
-    <!-- Gradient overlay to keep text readable -->
-    <div class="hero-overlay" aria-hidden="true"></div>
-
-    <!-- Hero content on top of video -->
-    <div class="hero-content container">
-  <h1 class="hero-title">
-    <span class="brand-highlight">Stackly</span>: Driving the Next Era of Paper & Packaging.
-  </h1>
-
+  <section class="hero-pack">
+  <div class="hero-left">
+   <div class="image-frame">
+  <img src="assets/iamges/coffee.webp" class="hero-img active" alt="">
+  <img src="assets/iamges/blog.webp" class="hero-img" alt="">
+  <img src="assets/iamges/blog1.webp" class="hero-img" alt="">
 </div>
 
-  </section>
+  </div>
 
-  <!-- other main content (kept empty here so you can add sections below) -->
-</main>
+  <div class="hero-right">
+    <div class="hero-overlay"></div>
 
-  
+    <div class="hero-content  animate-right">
+      <h1 class="hero-title">
+        <span>Innovative</span>
+        <span>Packaging</span>
+        <span>To</span>
+        <span>Enhance</span>
+        <span>Brands</span>
+      </h1>
+
+      <p class="hero-text">
+        High-quality, sustainable packaging solutions designed to elevate
+        modern brands and businesses.
+      </p>
+
+      <a href="404page.html" class="hero-btn">Get Started</a>
+    </div>
+  </div>
+</section>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const images = document.querySelectorAll(".hero-img");
+  let index = 0;
+
+  function showNextImage() {
+    images.forEach(img => img.classList.remove("active"));
+    images[index].classList.add("active");
+
+    index = (index + 1) % images.length;
+  }
+
+  // First image delay
+  setTimeout(() => {
+    showNextImage();
+
+    // Change image every 3 seconds
+    setInterval(showNextImage, 3000);
+  }, 800);
+});
+</script>
 
 
 
+
+<section class="trust-stats-section" id="trustStats">
+
+  <!-- LEFT: STATS -->
+  <div class="stats-box">
+
+    <div class="stat-item">
+      <svg class="progress-ring" width="120" height="120">
+        <circle class="progress-ring-bg" cx="60" cy="60" r="52"></circle>
+        <circle class="progress-ring-fill" cx="60" cy="60" r="52" data-percent="95"></circle>
+      </svg>
+      <div class="stat-text">
+        <span class="stat-number" data-target="95">0</span>%
+        <p>Quality</p>
+      </div>
+    </div>
+
+    <div class="stat-item">
+      <svg class="progress-ring" width="120" height="120">
+        <circle class="progress-ring-bg" cx="60" cy="60" r="52"></circle>
+        <circle class="progress-ring-fill" cx="60" cy="60" r="52" data-percent="93"></circle>
+      </svg>
+      <div class="stat-text">
+        <span class="stat-number" data-target="93">0</span>%
+        <p>Sustainable</p>
+      </div>
+    </div>
+
+    <div class="stat-item">
+      <svg class="progress-ring" width="120" height="120">
+        <circle class="progress-ring-bg" cx="60" cy="60" r="52"></circle>
+        <circle class="progress-ring-fill" cx="60" cy="60" r="52" data-percent="90"></circle>
+      </svg>
+      <div class="stat-text">
+        <span class="stat-number" data-target="90">0</span>%
+        <p>Design</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- RIGHT: TRUSTED BRANDS -->
+  <div class="brands-box">
+    <h3>Trusted By Brands Like</h3>
+
+    <div class="brand-logos">
+      <img src="assets/iamges/marque1.webp" alt="Brand 1">
+      <img src="assets/iamges/marque2.webp" alt="Brand 2">
+      <img src="assets/iamges/marque3.webp" alt="Brand 3">
+      <img src="assets/iamges/marque4.webp" alt="Brand 1">
+      <img src="assets/iamges/marque5.webp" alt="Brand 2">
+      <img src="assets/iamges/marque6.webp" alt="Brand 3">
+    </div>
+  </div>
+
+</section>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+  const section = document.getElementById("trustStats");
+  const stats = document.querySelectorAll(".stat-item");
+  const brands = document.querySelector(".brands-box");
+  let started = false;
+
+  function animateStats() {
+    stats.forEach((stat, index) => {
+      setTimeout(() => stat.classList.add("active"), index * 200);
+
+      const number = stat.querySelector(".stat-number");
+      const target = +number.dataset.target;
+      let count = 0;
+
+      const increment = target / 40;
+      const counter = setInterval(() => {
+        count += increment;
+        if (count >= target) {
+          number.textContent = target;
+          clearInterval(counter);
+        } else {
+          number.textContent = Math.floor(count);
+        }
+      }, 25);
+
+      const circle = stat.querySelector(".progress-ring-fill");
+      const percent = circle.dataset.percent;
+      const offset = 326 - (326 * percent) / 100;
+      circle.style.strokeDashoffset = offset;
+    });
+
+    brands.classList.add("active");
+  }
+
+  function onScroll() {
+    const sectionTop = section.getBoundingClientRect().top;
+    if (sectionTop < window.innerHeight - 150 && !started) {
+      started = true;
+      animateStats();
+    }
+  }
+
+  window.addEventListener("scroll", onScroll);
+});
+</script>
+
+
+
+<section class="about-packaging" id="aboutPackaging">
+
+  <div class="about-left">
+    <span class="about-label">About Us</span>
+
+    <h2 class="about-title">
+      We Are Solutions For<br>
+      Your Brand Packaging
+    </h2>
+
+    <p class="about-desc">
+      We provide innovative and sustainable packaging solutions designed
+      to enhance brand identity, protect products, and deliver value
+      through modern manufacturing excellence.
+    </p>
+
+    <ul class="about-points">
+      <li>Innovative Packaging</li>
+      <li>Creative Solutions</li>
+      <li>Customer Satisfaction</li>
+      <li>Offers Significant Value</li>
+      <li>Continuous Improvement</li>
+      <li>Conserving Natural Resources</li>
+    </ul>
+
+    <a href="404page.html" class="about-btn">About Us</a>
+  </div>
+ <div class="about-right">
+    <img
+      src="assets/iamges/paper.webp"
+      alt="Packaging Manufacturing"
+      class="about-image"
+    >
+  </div>
+
+</section>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const section = document.getElementById("aboutPackaging");
+  const left = section.querySelector(".about-left");
+  const items = left.querySelectorAll(".about-points li");
+
+  function onScroll() {
+    const top = section.getBoundingClientRect().top;
+    if (top < window.innerHeight - 150) {
+      left.classList.add("active");
+
+      items.forEach((item, index) => {
+        item.style.transitionDelay = `${index * 0.15}s`;
+      });
+
+      window.removeEventListener("scroll", onScroll);
+    }
+  }
+
+  window.addEventListener("scroll", onScroll);
+});
+</script>
+
+
+
+
+
+
+
+
+<section class="whyus-section" id="whyUs">
+
+  <!-- LEFT IMAGE -->
+  <div class="whyus-left">
+    <div class="image-wrapper">
+      <img src="assets/iamges/home1.6.webp" alt="Stackly Paper Packaging">
+
+      <!-- CARD ON IMAGE -->
+      <div class="image-card">
+        <h4>We Produce Premium Paper Packaging</h4>
+        <p>
+          Stackly delivers eco-friendly, durable, and custom paper
+          packaging solutions that protect products and elevate brands.
+        </p>
+        <a href="404page.html">View Projects →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT CONTENT -->
+  <div class="whyus-right">
+    <span class="whyus-label">Why Us</span>
+
+    <h2>Accelerating Innovations In Paper Packaging</h2>
+
+    <p class="whyus-desc">
+      Stackly specializes in sustainable paper packaging solutions
+      engineered to meet modern industry standards while offering
+      superior strength, safety, and visual appeal.
+    </p>
+
+    <div class="whyus-point">
+      <h4>Best Quality Paper Packaging</h4>
+      <p>
+        We use high-grade recyclable materials and advanced manufacturing
+        processes to ensure consistent quality and durability.
+      </p>
+    </div>
+
+    <div class="whyus-point">
+      <h4>Creative & Custom Designs</h4>
+      <p>
+        Our design-driven approach creates visually striking paper
+        packaging that enhances brand recognition and customer trust.
+      </p>
+    </div>
+
+    <div class="whyus-point">
+      <h4>Environmentally Responsible</h4>
+      <p>
+        Stackly packaging is biodegradable, recyclable, and optimized
+        to reduce environmental impact across the supply chain.
+      </p>
+    </div>
+  </div>
+
+</section>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const section = document.getElementById("whyUs");
+  const image = section.querySelector(".image-wrapper img");
+  const card = section.querySelector(".image-card");
+  let started = false;
+
+  function animateWhyUs() {
+    const sectionTop = section.getBoundingClientRect().top;
+
+    if (sectionTop < window.innerHeight - 150 && !started) {
+      started = true;
+
+      // Image appears first
+      image.classList.add("active");
+
+      // Card appears after 3 seconds
+      setTimeout(() => {
+        card.classList.add("active");
+      }, 3000);
+    }
+  }
+
+  window.addEventListener("scroll", animateWhyUs);
+});
+</script>
+
+
+
+
+<section class="services-section" id="servicesSection">
+
+ <div class="services-header">
+  <div class="services-subtitle">Our Services</div>
+  <h2 class="services-title">
+    We Provide Various Kinds Of Packaging
+  </h2>
+</div>
+
+
+
+  <!-- GALLERY -->
+  <div class="gallery-wrapper">
+    <div class="gallery-grid-2">
+
+      <!-- COLUMN 1 (2 IMAGES) -->
+      <div class="gallery-col">
+        <div class="gallery-item">
+          <img src="assets/iamges/e1.webp" alt="">
+          <div class="gallery-overlay">
+            <h4>Food Packaging</h4>
+            <p>Safe & sustainable packaging</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="assets/iamges/e2.webp" alt="">
+          <div class="gallery-overlay">
+            <h4>Box Packaging</h4>
+            <p>Durable paper boxes</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- COLUMN 2 (3 IMAGES) -->
+      <div class="gallery-col">
+        <div class="gallery-item">
+          <img src="assets/iamges/e3.webp" alt="">
+          <div class="gallery-overlay">
+            <h4>Coffee Packaging</h4>
+            <p>Premium coffee pouches</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="assets/iamges/e4.webp" alt="">
+          <div class="gallery-overlay">
+            <h4>Cosmetic Packaging</h4>
+            <p>Modern cosmetic designs</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="assets/iamges/e5.webp" alt="">
+          <div class="gallery-overlay">
+            <h4>Bottle Packaging</h4>
+            <p>Eco bottle solutions</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const section = document.getElementById("servicesSection");
+  const header = section.querySelector(".services-header");
+  const items = section.querySelectorAll(".gallery-item");
+  let started = false;
+
+  function animateServices() {
+    const top = section.getBoundingClientRect().top;
+
+    if (top < window.innerHeight - 150 && !started) {
+      started = true;
+      header.classList.add("active");
+
+      items.forEach((item, index) => {
+        setTimeout(() => {
+          item.classList.add("active");
+        }, index * 150);
+      });
+    }
+  }
+
+  window.addEventListener("scroll", animateServices);
+  animateServices();
+});
+</script>
 
 
 <!-- FOOTER -->
